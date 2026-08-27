@@ -1,27 +1,225 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
+
 <head>
-    <title>Security Awareness Test</title>
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Security Awareness</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1e293b;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 650px;
+}
+
+
+.card {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    text-align: center;
+    animation: show 0.6s ease;
+}
+
+
+@keyframes show {
+    from {
+        opacity:0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+.icon {
+    width:90px;
+    height:90px;
+    margin:auto;
+    border-radius:50%;
+    background:#fee2e2;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:45px;
+}
+
+
+h1 {
+    margin-top:25px;
+    color:#0f172a;
+    font-size:32px;
+}
+
+
+.subtitle {
+    color:#64748b;
+    font-size:18px;
+    line-height:1.8;
+}
+
+
+.alert {
+    margin-top:25px;
+    background:#eff6ff;
+    border-right:5px solid #2563eb;
+    padding:20px;
+    border-radius:15px;
+    text-align:right;
+    line-height:1.8;
+}
+
+
+.features {
+    margin-top:25px;
+    text-align:right;
+}
+
+
+.feature {
+    background:#f8fafc;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:12px;
+}
+
+
+.button {
+
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 35px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    font-size:17px;
+    transition:.3s;
+
+}
+
+
+.button:hover {
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
+
+
+.footer {
+    margin-top:25px;
+    color:#94a3b8;
+    font-size:14px;
+}
+
+
+</style>
+
 </head>
+
 
 <body>
 
-<h1>اختبار التوعية الأمنية</h1>
 
-<p>
-لقد وصلت إلى هذه الصفحة ضمن تجربة توعوية عن التصيد الإلكتروني.
+<div class="container">
+
+<div class="card">
+
+
+<div class="icon">
+🛡️
+</div>
+
+
+<h1>
+اختبار التوعية الأمنية
+</h1>
+
+
+<p class="subtitle">
+تم فتح هذه الصفحة ضمن تجربة توعوية تهدف إلى تعزيز الوعي ضد رسائل التصيد الإلكتروني.
 </p>
 
-<p>
-تذكر:
-</p>
 
-<ul>
-<li>تحقق دائماً من مصدر الرسالة.</li>
-<li>لا تضغط على روابط غير متوقعة.</li>
-<li>لا تدخل بياناتك في صفحات مجهولة.</li>
-</ul>
+
+<div class="alert">
+
+<strong>
+تنبيه مهم:
+</strong>
+
+<br>
+
+قبل فتح أي رابط أو ملف، تأكد دائماً من مصدر الرسالة وصحة المرسل.
+
+</div>
+
+
+
+<div class="features">
+
+
+<div class="feature">
+🔍 تحقق من عنوان البريد الإلكتروني قبل التفاعل معه.
+</div>
+
+
+<div class="feature">
+🔗 تجنب فتح الروابط غير المتوقعة أو مجهولة المصدر.
+</div>
+
+
+<div class="feature">
+🔐 لا تدخل بياناتك الشخصية أو بيانات الدخول في صفحات غير موثوقة.
+</div>
+
+
+<div class="feature">
+📢 قم بالإبلاغ عن أي رسالة مشبوهة لقسم تقنية المعلومات.
+</div>
+
+
+</div>
+
+
+
+<a class="button">
+تعلم المزيد عن الأمن السيبراني
+</a>
+
+
+
+<div class="footer">
+Security Awareness Program
+</div>
+
+
+</div>
+
+</div>
+
 
 </body>
+
 </html>
