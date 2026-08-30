@@ -2,232 +2,219 @@
 <html lang="ar" dir="rtl">
 
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FWTTE61GJS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-FWTTE61GJS');
-</script>    
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FWTTE61GJS"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
 
-<title>Security Awareness</title>
+        gtag('config', 'G-FWTTE61GJS');
+    </script>
 
-<style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-* {
-    box-sizing: border-box;
-    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-}
+    <title>اختبار التوعية الأمنية</title>
 
-body {
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(135deg, #0f172a, #1e3a8a);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #1e293b;
-}
+    <style>
 
+        * {
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        }
 
-.container {
-    width: 90%;
-    max-width: 650px;
-}
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #1e293b;
+            padding: 30px 15px;
+        }
 
+        .container {
+            width: 100%;
+            max-width: 650px;
+        }
 
-.card {
-    background: white;
-    border-radius: 24px;
-    padding: 40px;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
-    text-align: center;
-    animation: show 0.6s ease;
-}
+        .card {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 42px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.28);
+            text-align: center;
+            animation: show 0.6s ease;
+        }
 
+        @keyframes show {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
 
-@keyframes show {
-    from {
-        opacity:0;
-        transform: translateY(30px);
-    }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
 
-    to {
-        opacity:1;
-        transform:translateY(0);
-    }
-}
+        /* Warning Icon */
 
+        .icon {
+            width: 95px;
+            height: 95px;
+            margin: 0 auto 22px;
+            border-radius: 50%;
+            background: #fff7ed;
+            border: 3px solid #f59e0b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.18);
+        }
 
-.icon {
-    width:90px;
-    height:90px;
-    margin:auto;
-    border-radius:50%;
-    background:#fee2e2;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:45px;
-}
+        .warning {
+            font-size: 52px;
+            line-height: 1;
+        }
 
+        h1 {
+            margin: 10px 0 15px;
+            color: #0f172a;
+            font-size: 31px;
+            font-weight: 700;
+        }
 
-h1 {
-    margin-top:25px;
-    color:#0f172a;
-    font-size:32px;
-}
+        .subtitle {
+            color: #64748b;
+            font-size: 17px;
+            line-height: 1.9;
+            margin-bottom: 25px;
+        }
 
+        .alert {
+            margin-top: 25px;
+            background: #eff6ff;
+            border-right: 5px solid #2563eb;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: right;
+            line-height: 1.9;
+            font-size: 16px;
+        }
 
-.subtitle {
-    color:#64748b;
-    font-size:18px;
-    line-height:1.8;
-}
+        .alert strong {
+            display: block;
+            color: #1e3a8a;
+            margin-bottom: 5px;
+            font-size: 17px;
+        }
 
+        .features {
+            margin-top: 25px;
+            text-align: right;
+        }
 
-.alert {
-    margin-top:25px;
-    background:#eff6ff;
-    border-right:5px solid #2563eb;
-    padding:20px;
-    border-radius:15px;
-    text-align:right;
-    line-height:1.8;
-}
+        .feature {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 15px 17px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            line-height: 1.7;
+            transition: 0.2s ease;
+        }
 
+        .feature:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(15, 23, 42, 0.07);
+        }
 
-.features {
-    margin-top:25px;
-    text-align:right;
-}
+        @media (max-width: 600px) {
 
+            .card {
+                padding: 28px 20px;
+                border-radius: 20px;
+            }
 
-.feature {
-    background:#f8fafc;
-    padding:15px;
-    border-radius:12px;
-    margin-bottom:12px;
-}
+            h1 {
+                font-size: 26px;
+            }
 
+            .subtitle {
+                font-size: 16px;
+            }
 
-.button {
+            .icon {
+                width: 80px;
+                height: 80px;
+            }
 
-    display:inline-block;
-    margin-top:30px;
-    padding:14px 35px;
-    background:#2563eb;
-    color:white;
-    text-decoration:none;
-    border-radius:12px;
-    font-size:17px;
-    transition:.3s;
+            .warning {
+                font-size: 44px;
+            }
+        }
 
-}
-
-
-.button:hover {
-    background:#1d4ed8;
-    transform:translateY(-3px);
-}
-
-
-.footer {
-    margin-top:25px;
-    color:#94a3b8;
-    font-size:14px;
-}
-
-
-</style>
+    </style>
 
 </head>
 
 
 <body>
 
+    <div class="container">
 
-<div class="container">
+        <div class="card">
 
-<div class="card">
+            <div class="icon">
+                <span class="warning">⚠</span>
+            </div>
 
+            <h1>
+                اختبار التوعية الأمنية
+            </h1>
 
-<div class="icon">
-🛡️
-</div>
+            <p class="subtitle">
+                تم فتح هذه الصفحة ضمن تجربة توعوية تهدف إلى تعزيز الوعي ضد رسائل التصيد الإلكتروني.
+            </p>
 
+            <div class="alert">
 
-<h1>
-اختبار التوعية الأمنية
-</h1>
+                <strong>
+                    ⚠ تنبيه مهم
+                </strong>
 
+                قبل فتح أي رابط أو ملف، تأكد دائماً من مصدر الرسالة وصحة المرسل.
 
-<p class="subtitle">
-تم فتح هذه الصفحة ضمن تجربة توعوية تهدف إلى تعزيز الوعي ضد رسائل التصيد الإلكتروني.
-</p>
+            </div>
 
+            <div class="features">
 
+                <div class="feature">
+                    🔍 تحقق من عنوان البريد الإلكتروني قبل التفاعل معه.
+                </div>
 
-<div class="alert">
+                <div class="feature">
+                    🔗 تجنب فتح الروابط غير المتوقعة أو مجهولة المصدر.
+                </div>
 
-<strong>
-تنبيه مهم:
-</strong>
+                <div class="feature">
+                    🔐 لا تدخل بياناتك الشخصية أو بيانات الدخول في صفحات غير موثوقة.
+                </div>
 
-<br>
+                <div class="feature">
+                    📢 قم بالإبلاغ عن أي رسالة مشبوهة لقسم أمن المعلومات.
+                </div>
 
-قبل فتح أي رابط أو ملف، تأكد دائماً من مصدر الرسالة وصحة المرسل.
+            </div>
 
-</div>
+        </div>
 
-
-
-<div class="features">
-
-
-<div class="feature">
-🔍 تحقق من عنوان البريد الإلكتروني قبل التفاعل معه.
-</div>
-
-
-<div class="feature">
-🔗 تجنب فتح الروابط غير المتوقعة أو مجهولة المصدر.
-</div>
-
-
-<div class="feature">
-🔐 لا تدخل بياناتك الشخصية أو بيانات الدخول في صفحات غير موثوقة.
-</div>
-
-
-<div class="feature">
-📢 قم بالإبلاغ عن أي رسالة مشبوهة لقسم تقنية المعلومات.
-</div>
-
-
-</div>
-
-
-
-<a class="button">
-تعلم المزيد عن الأمن السيبراني
-</a>
-
-
-
-<div class="footer">
-Security Awareness Program
-</div>
-
-
-</div>
-
-</div>
-
+    </div>
 
 </body>
 
